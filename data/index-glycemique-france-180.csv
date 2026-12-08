@@ -1,0 +1,181 @@
+slug,nom,categorie,ig,niveau,glucides_100g,fibres_100g,portion_std_g,cg_portion,url_fiche
+baguette-blanche,Baguette blanche traditionnelle,Pains & Viennoiseries,78,eleve,56.0,2.8,60,26.2,https://olvernlab.com/blogs/index-glycemique/baguette-blanche
+pain-complet,Pain complet,Pains & Viennoiseries,65,moyen,45.0,6.8,60,17.6,https://olvernlab.com/blogs/index-glycemique/pain-complet
+pain-au-levain,Pain au levain naturel,Pains & Viennoiseries,52,bas,48.0,4.2,60,15.0,https://olvernlab.com/blogs/index-glycemique/pain-au-levain
+riz-basmati,Riz basmati blanc cuit,Féculents & Céréales,50,bas,27.5,0.6,150,20.6,https://olvernlab.com/blogs/index-glycemique/riz-basmati
+riz-blanc,Riz blanc classique cuit,Féculents & Céréales,72,eleve,28.0,0.4,150,30.2,https://olvernlab.com/blogs/index-glycemique/riz-blanc
+pates-blanches-al-dente,Pâtes blanches cuites al dente,Féculents & Céréales,49,bas,25.0,1.5,150,18.4,https://olvernlab.com/blogs/index-glycemique/pates-blanches-al-dente
+pates-completes,Pâtes complètes cuites al dente,Féculents & Céréales,40,bas,22.5,4.2,150,13.5,https://olvernlab.com/blogs/index-glycemique/pates-completes
+pomme-de-terre-vapeur,Pomme de terre à la vapeur (avec peau),Féculents & Céréales,65,moyen,17.5,1.8,150,17.1,https://olvernlab.com/blogs/index-glycemique/pomme-de-terre-vapeur
+puree-pommes-de-terre,Purée de pommes de terre,Féculents & Céréales,85,eleve,15.0,1.4,200,25.5,https://olvernlab.com/blogs/index-glycemique/puree-pommes-de-terre
+patate-douce,Patate douce cuite à la vapeur,Féculents & Céréales,46,bas,17.0,3.0,150,11.7,https://olvernlab.com/blogs/index-glycemique/patate-douce
+flocons-d-avoine,"Flocons d'avoine (nature, peu cuits)",Petits-déjeuners & Encas,55,bas,58.7,10.0,45,14.5,https://olvernlab.com/blogs/index-glycemique/flocons-d-avoine
+banane-mure,Banane mûre (tigrée),Fruits,62,moyen,20.5,2.6,120,15.3,https://olvernlab.com/blogs/index-glycemique/banane-mure
+pomme,Pomme fraîche entière (avec peau),Fruits,36,bas,11.6,2.4,150,6.3,https://olvernlab.com/blogs/index-glycemique/pomme
+raisin,Raisin frais,Fruits,53,bas,16.0,0.9,125,10.6,https://olvernlab.com/blogs/index-glycemique/raisin
+dattes,Dattes séchées,Fruits,62,moyen,65.0,7.3,30,12.1,https://olvernlab.com/blogs/index-glycemique/dattes
+pasteque,Pastèque fraîche,Fruits,72,eleve,7.5,0.4,200,10.8,https://olvernlab.com/blogs/index-glycemique/pasteque
+lentilles-vertes,Lentilles vertes cuites,Légumes & Légumineuses,28,bas,16.0,7.9,150,6.7,https://olvernlab.com/blogs/index-glycemique/lentilles-vertes
+pois-chiches,Pois chiches cuits,Légumes & Légumineuses,33,bas,18.5,7.0,150,9.2,https://olvernlab.com/blogs/index-glycemique/pois-chiches
+quinoa,Quinoa cuit,Féculents & Céréales,53,bas,21.3,2.8,150,16.9,https://olvernlab.com/blogs/index-glycemique/quinoa
+semoule-couscous,Semoule de couscous cuite,Féculents & Céréales,65,moyen,23.2,1.4,150,22.6,https://olvernlab.com/blogs/index-glycemique/semoule-couscous
+croissant,Croissant au beurre,Pains & Viennoiseries,67,moyen,45.0,2.3,50,15.1,https://olvernlab.com/blogs/index-glycemique/croissant
+confiture,Confiture classique sucrée,Petits-déjeuners & Encas,65,moyen,60.0,1.0,20,7.8,https://olvernlab.com/blogs/index-glycemique/confiture
+miel,Miel de fleurs,Petits-déjeuners & Encas,61,moyen,81.0,0.2,15,7.4,https://olvernlab.com/blogs/index-glycemique/miel
+chocolat-noir-70,Chocolat noir 70 % de cacao,Petits-déjeuners & Encas,25,bas,34.0,10.5,20,1.7,https://olvernlab.com/blogs/index-glycemique/chocolat-noir-70
+yaourt-nature,Yaourt nature entier,Produits laitiers & Boissons végétales,27,bas,4.5,0.0,125,1.5,https://olvernlab.com/blogs/index-glycemique/yaourt-nature
+lait-d-avoine,Boisson végétale à l'avoine (sans sucre ajouté),Produits laitiers & Boissons végétales,69,moyen,6.8,0.8,250,11.7,https://olvernlab.com/blogs/index-glycemique/lait-d-avoine
+jus-d-orange,Jus d'orange (même 100 % pur jus),Produits laitiers & Boissons végétales,52,bas,9.5,0.2,200,9.9,https://olvernlab.com/blogs/index-glycemique/jus-d-orange
+carotte-cuite,Carotte cuite,Légumes & Légumineuses,49,bas,6.5,2.9,120,3.8,https://olvernlab.com/blogs/index-glycemique/carotte-cuite
+avocat,Avocat frais,Légumes & Légumineuses,10,bas,1.8,6.7,100,0.2,https://olvernlab.com/blogs/index-glycemique/avocat
+amandes,Amandes entières nature,Petits-déjeuners & Encas,15,bas,6.0,12.5,30,0.3,https://olvernlab.com/blogs/index-glycemique/amandes
+riz-complet,Riz complet (brun) cuit,Féculents & Céréales,50,bas,23.0,1.8,150,17.2,https://olvernlab.com/blogs/index-glycemique/riz-complet
+riz-noir-venere,Riz noir vénéré cuit,Féculents & Céréales,42,bas,24.0,3.2,150,15.1,https://olvernlab.com/blogs/index-glycemique/riz-noir-venere
+riz-gluant,Riz gluant / riz à sushi cuit,Féculents & Céréales,88,eleve,30.0,0.3,150,39.6,https://olvernlab.com/blogs/index-glycemique/riz-gluant
+riz-jasmin-thai,Riz thaï / jasmin blanc cuit,Féculents & Céréales,82,eleve,28.5,0.4,150,35.1,https://olvernlab.com/blogs/index-glycemique/riz-jasmin-thai
+pates-blanches-trop-cuites,Pâtes blanches très cuites,Féculents & Céréales,62,moyen,26.0,1.4,150,24.2,https://olvernlab.com/blogs/index-glycemique/pates-blanches-trop-cuites
+spaghetti-al-dente,Spaghettis blancs al dente,Féculents & Céréales,44,bas,25.0,1.5,150,16.5,https://olvernlab.com/blogs/index-glycemique/spaghetti-al-dente
+gnocchi,Gnocchis de pomme de terre,Féculents & Céréales,68,moyen,31.0,1.6,180,37.9,https://olvernlab.com/blogs/index-glycemique/gnocchi
+boulgour,Boulgour de blé cuit,Féculents & Céréales,48,bas,18.6,4.5,150,13.4,https://olvernlab.com/blogs/index-glycemique/boulgour
+sarrasin,Sarrasin (kasha) cuit,Féculents & Céréales,40,bas,20.0,2.7,150,12.0,https://olvernlab.com/blogs/index-glycemique/sarrasin
+orge-perle,Orge perlé cuit,Féculents & Céréales,28,bas,28.2,3.8,150,11.8,https://olvernlab.com/blogs/index-glycemique/orge-perle
+polenta,Polenta (semoule de maïs cuite),Féculents & Céréales,70,eleve,16.5,1.0,180,20.8,https://olvernlab.com/blogs/index-glycemique/polenta
+mais-doux,Maïs doux en grains cuit,Féculents & Céréales,54,bas,19.0,2.4,120,12.3,https://olvernlab.com/blogs/index-glycemique/mais-doux
+pomme-de-terre-frites,Frites de pomme de terre,Féculents & Céréales,75,eleve,36.0,3.2,130,35.1,https://olvernlab.com/blogs/index-glycemique/pomme-de-terre-frites
+pomme-de-terre-au-four,Pomme de terre cuite au four,Féculents & Céréales,85,eleve,21.0,2.2,180,32.1,https://olvernlab.com/blogs/index-glycemique/pomme-de-terre-au-four
+chips-pomme-de-terre,Chips de pomme de terre,Petits-déjeuners & Encas,56,moyen,51.0,4.4,30,8.6,https://olvernlab.com/blogs/index-glycemique/chips-pomme-de-terre
+pain-de-mie-blanc,Pain de mie blanc,Pains & Viennoiseries,75,eleve,49.0,2.5,50,18.4,https://olvernlab.com/blogs/index-glycemique/pain-de-mie-blanc
+pain-de-mie-complet,Pain de mie complet,Pains & Viennoiseries,69,moyen,44.0,5.5,50,15.2,https://olvernlab.com/blogs/index-glycemique/pain-de-mie-complet
+pain-seigle-integral,Pain de seigle intégral (Pumpernickel),Pains & Viennoiseries,45,bas,41.0,7.5,60,11.1,https://olvernlab.com/blogs/index-glycemique/pain-seigle-integral
+pain-aux-cereales,Pain aux céréales et graines (boulanger),Pains & Viennoiseries,52,bas,44.0,5.8,60,13.7,https://olvernlab.com/blogs/index-glycemique/pain-aux-cereales
+pain-sans-gluten,Pain sans gluten du commerce (farine riz/maïs),Pains & Viennoiseries,80,eleve,48.0,2.5,60,23.0,https://olvernlab.com/blogs/index-glycemique/pain-sans-gluten
+brioche,Brioche tranchée,Pains & Viennoiseries,70,eleve,52.0,2.0,50,18.2,https://olvernlab.com/blogs/index-glycemique/brioche
+pain-au-chocolat,Pain au chocolat (chocolatine),Pains & Viennoiseries,65,moyen,44.0,2.5,60,17.2,https://olvernlab.com/blogs/index-glycemique/pain-au-chocolat
+biscottes-blanches,Biscottes blanches,Pains & Viennoiseries,74,eleve,72.0,3.5,30,16.0,https://olvernlab.com/blogs/index-glycemique/biscottes-blanches
+galettes-de-riz,Galettes de riz soufflé,Petits-déjeuners & Encas,85,eleve,81.0,2.0,20,13.8,https://olvernlab.com/blogs/index-glycemique/galettes-de-riz
+wasa-fibres,Tartines seigle riches en fibres (Wasa Fibres),Pains & Viennoiseries,35,bas,54.0,20.0,30,5.7,https://olvernlab.com/blogs/index-glycemique/wasa-fibres
+cracotte,Tartines croustillantes blanches,Petits-déjeuners & Encas,76,eleve,76.0,2.5,25,14.4,https://olvernlab.com/blogs/index-glycemique/cracotte
+corn-flakes,Pétales de maïs (Corn Flakes),Petits-déjeuners & Encas,81,eleve,84.0,3.0,40,27.2,https://olvernlab.com/blogs/index-glycemique/corn-flakes
+muesli-croustillant-sucre,Muesli croustillant sucré (granola du commerce),Petits-déjeuners & Encas,68,moyen,63.0,6.0,45,19.3,https://olvernlab.com/blogs/index-glycemique/muesli-croustillant-sucre
+muesli-sans-sucre,Muesli traditionnel sans sucre ajouté,Petits-déjeuners & Encas,48,bas,56.0,9.0,45,12.1,https://olvernlab.com/blogs/index-glycemique/muesli-sans-sucre
+son-d-avoine,Son d'avoine,Petits-déjeuners & Encas,15,bas,48.0,15.4,30,2.2,https://olvernlab.com/blogs/index-glycemique/son-d-avoine
+banane-verte,Banane peu mûre (jaune-vert),Fruits,42,bas,18.0,3.1,120,9.1,https://olvernlab.com/blogs/index-glycemique/banane-verte
+poire,Poire fraîche (avec peau),Fruits,38,bas,12.0,3.1,150,6.8,https://olvernlab.com/blogs/index-glycemique/poire
+orange-entiere,Orange entière (non pressée),Fruits,35,bas,8.6,2.4,150,4.5,https://olvernlab.com/blogs/index-glycemique/orange-entiere
+clementine,Clémentine / Mandarine,Fruits,30,bas,9.2,1.8,120,3.3,https://olvernlab.com/blogs/index-glycemique/clementine
+pamplemousse,Pamplemousse frais,Fruits,25,bas,6.8,1.4,150,2.5,https://olvernlab.com/blogs/index-glycemique/pamplemousse
+fraises,Fraises fraîches,Fruits,25,bas,6.0,2.0,150,2.2,https://olvernlab.com/blogs/index-glycemique/fraises
+framboises,Framboises fraîches,Fruits,25,bas,5.4,6.5,125,1.7,https://olvernlab.com/blogs/index-glycemique/framboises
+myrtilles,Myrtilles fraîches,Fruits,40,bas,10.5,2.4,125,5.2,https://olvernlab.com/blogs/index-glycemique/myrtilles
+cerises,Cerises fraîches,Fruits,22,bas,12.5,2.1,125,3.4,https://olvernlab.com/blogs/index-glycemique/cerises
+peche,Pêche ou Nectarine fraîche,Fruits,35,bas,9.5,1.9,140,4.7,https://olvernlab.com/blogs/index-glycemique/peche
+abricot-frais,Abricots frais,Fruits,34,bas,9.0,2.0,120,3.7,https://olvernlab.com/blogs/index-glycemique/abricot-frais
+abricots-secs,Abricots secs,Fruits,32,bas,53.0,7.3,30,5.1,https://olvernlab.com/blogs/index-glycemique/abricots-secs
+kiwi,Kiwi frais,Fruits,50,bas,11.0,3.0,120,6.6,https://olvernlab.com/blogs/index-glycemique/kiwi
+mangue,Mangue fraîche,Fruits,51,bas,13.5,1.6,140,9.6,https://olvernlab.com/blogs/index-glycemique/mangue
+ananas,Ananas frais,Fruits,59,moyen,11.8,1.4,140,9.7,https://olvernlab.com/blogs/index-glycemique/ananas
+melon,Melon charentais,Fruits,60,moyen,8.0,0.9,180,8.6,https://olvernlab.com/blogs/index-glycemique/melon
+figue-fraiche,Figue fraîche,Fruits,35,bas,13.5,2.9,100,4.7,https://olvernlab.com/blogs/index-glycemique/figue-fraiche
+figues-seches,Figues sèches,Fruits,61,moyen,54.0,9.8,30,9.9,https://olvernlab.com/blogs/index-glycemique/figues-seches
+pruneaux,Pruneaux secs,Fruits,29,bas,44.0,7.1,30,3.8,https://olvernlab.com/blogs/index-glycemique/pruneaux
+raisins-secs,Raisins secs,Fruits,64,moyen,71.0,3.7,25,11.4,https://olvernlab.com/blogs/index-glycemique/raisins-secs
+compote-sans-sucre,Compote de pomme sans sucre ajouté,Fruits,38,bas,12.0,1.5,100,4.6,https://olvernlab.com/blogs/index-glycemique/compote-sans-sucre
+lentilles-corail,Lentilles corail cuites,Légumes & Légumineuses,26,bas,17.5,5.2,150,6.8,https://olvernlab.com/blogs/index-glycemique/lentilles-corail
+haricots-rouges,Haricots rouges cuits,Légumes & Légumineuses,24,bas,15.0,6.8,150,5.4,https://olvernlab.com/blogs/index-glycemique/haricots-rouges
+haricots-blancs,Haricots blancs cuits,Légumes & Légumineuses,31,bas,16.0,6.3,150,7.4,https://olvernlab.com/blogs/index-glycemique/haricots-blancs
+pois-casses,Pois cassés cuits,Légumes & Légumineuses,25,bas,15.5,6.5,150,5.8,https://olvernlab.com/blogs/index-glycemique/pois-casses
+feves,Fèves fraîches ou surgelées cuites,Légumes & Légumineuses,40,bas,10.5,5.4,150,6.3,https://olvernlab.com/blogs/index-glycemique/feves
+edamame,Edamame (fèves de soja vertes),Légumes & Légumineuses,18,bas,4.5,5.2,120,1.0,https://olvernlab.com/blogs/index-glycemique/edamame
+houmous,Houmous de pois chiches,Légumes & Légumineuses,25,bas,11.0,5.0,60,1.6,https://olvernlab.com/blogs/index-glycemique/houmous
+petits-pois,Petits pois cuits,Légumes & Légumineuses,48,bas,10.0,5.5,150,7.2,https://olvernlab.com/blogs/index-glycemique/petits-pois
+courge-butternut,Courge butternut rôtie,Légumes & Légumineuses,51,bas,8.5,2.0,150,6.5,https://olvernlab.com/blogs/index-glycemique/courge-butternut
+potimarron,Potimarron cuit,Légumes & Légumineuses,60,moyen,7.5,2.2,150,6.8,https://olvernlab.com/blogs/index-glycemique/potimarron
+betterave-cuite,Betterave rouge cuite,Légumes & Légumineuses,64,moyen,8.5,2.5,100,5.4,https://olvernlab.com/blogs/index-glycemique/betterave-cuite
+panais,Panais cuit,Légumes & Légumineuses,52,bas,12.0,4.5,150,9.4,https://olvernlab.com/blogs/index-glycemique/panais
+celeri-rave-cuit,Céleri-rave cuit,Légumes & Légumineuses,35,bas,5.0,3.8,150,2.6,https://olvernlab.com/blogs/index-glycemique/celeri-rave-cuit
+brocoli,Brocoli vapeur,Légumes & Légumineuses,15,bas,2.4,3.3,180,0.6,https://olvernlab.com/blogs/index-glycemique/brocoli
+courgette,Courgette cuite,Légumes & Légumineuses,15,bas,2.6,1.1,180,0.7,https://olvernlab.com/blogs/index-glycemique/courgette
+haricots-verts,Haricots verts cuits,Légumes & Légumineuses,15,bas,3.5,3.4,180,0.9,https://olvernlab.com/blogs/index-glycemique/haricots-verts
+epinards,Épinards frais ou cuits,Légumes & Légumineuses,15,bas,1.4,2.6,180,0.4,https://olvernlab.com/blogs/index-glycemique/epinards
+tomate,Tomate fraîche,Légumes & Légumineuses,15,bas,2.8,1.2,150,0.6,https://olvernlab.com/blogs/index-glycemique/tomate
+chou-fleur,Chou-fleur cuit ou en semoule,Légumes & Légumineuses,15,bas,2.5,2.4,180,0.7,https://olvernlab.com/blogs/index-glycemique/chou-fleur
+oignon,Oignon cuit,Légumes & Légumineuses,15,bas,6.2,1.7,70,0.7,https://olvernlab.com/blogs/index-glycemique/oignon
+champignons,Champignons de Paris,Légumes & Légumineuses,15,bas,1.2,1.8,150,0.3,https://olvernlab.com/blogs/index-glycemique/champignons
+lait-entier,Lait de vache entier,Produits laitiers & Boissons végétales,27,bas,4.7,0.0,250,3.2,https://olvernlab.com/blogs/index-glycemique/lait-entier
+lait-demi-ecreme,Lait de vache demi-écrémé,Produits laitiers & Boissons végétales,32,bas,4.8,0.0,250,3.8,https://olvernlab.com/blogs/index-glycemique/lait-demi-ecreme
+lait-soja-nature,Boisson au soja sans sucre ajouté,Produits laitiers & Boissons végétales,25,bas,1.5,0.6,250,0.9,https://olvernlab.com/blogs/index-glycemique/lait-soja-nature
+lait-amande-sans-sucre,Lait d'amande sans sucre ajouté,Produits laitiers & Boissons végétales,25,bas,0.5,0.4,250,0.3,https://olvernlab.com/blogs/index-glycemique/lait-amande-sans-sucre
+lait-coco-boisson,Boisson à la noix de coco sans sucre,Produits laitiers & Boissons végétales,35,bas,2.5,0.2,250,2.2,https://olvernlab.com/blogs/index-glycemique/lait-coco-boisson
+lait-de-riz,Boisson végétale au riz,Produits laitiers & Boissons végétales,85,eleve,10.5,0.1,250,22.3,https://olvernlab.com/blogs/index-glycemique/lait-de-riz
+fromage-blanc-nature,Fromage blanc nature,Produits laitiers & Boissons végétales,30,bas,3.8,0.0,150,1.7,https://olvernlab.com/blogs/index-glycemique/fromage-blanc-nature
+skyr-nature,Skyr nature,Produits laitiers & Boissons végétales,25,bas,4.0,0.0,150,1.5,https://olvernlab.com/blogs/index-glycemique/skyr-nature
+yaourt-grec,Yaourt à la grecque nature,Produits laitiers & Boissons végétales,25,bas,3.5,0.0,150,1.3,https://olvernlab.com/blogs/index-glycemique/yaourt-grec
+kefir-de-lait,Kéfir de lait nature,Produits laitiers & Boissons végétales,30,bas,4.0,0.0,200,2.4,https://olvernlab.com/blogs/index-glycemique/kefir-de-lait
+emmental-comte,Comté / Emmental affiné,Produits laitiers & Boissons végétales,0,bas,0.4,0.0,40,0.0,https://olvernlab.com/blogs/index-glycemique/emmental-comte
+mozzarella,Mozzarella fraîche,Produits laitiers & Boissons végétales,0,bas,1.0,0.0,60,0.0,https://olvernlab.com/blogs/index-glycemique/mozzarella
+jus-de-pomme,Jus de pomme clair,Produits laitiers & Boissons végétales,44,bas,11.2,0.1,200,9.9,https://olvernlab.com/blogs/index-glycemique/jus-de-pomme
+jus-de-raisin,Jus de raisin,Produits laitiers & Boissons végétales,55,bas,15.5,0.1,200,17.1,https://olvernlab.com/blogs/index-glycemique/jus-de-raisin
+cola-sucre,Soda au cola classique sucré,Produits laitiers & Boissons végétales,63,moyen,10.6,0.0,330,22.0,https://olvernlab.com/blogs/index-glycemique/cola-sucre
+the-glace-sucre,Thé glacé sucré du commerce,Produits laitiers & Boissons végétales,60,moyen,7.0,0.0,330,13.9,https://olvernlab.com/blogs/index-glycemique/the-glace-sucre
+boisson-energisante,Boisson énergisante sucrée,Produits laitiers & Boissons végétales,70,eleve,11.0,0.0,250,19.2,https://olvernlab.com/blogs/index-glycemique/boisson-energisante
+chocolat-chaud-sucre,Chocolat chaud en poudre sucré,Produits laitiers & Boissons végétales,65,moyen,11.5,0.8,250,18.7,https://olvernlab.com/blogs/index-glycemique/chocolat-chaud-sucre
+pain-perdu,Pain perdu maison sucré,Pains & Viennoiseries,68,moyen,36.0,1.5,120,29.4,https://olvernlab.com/blogs/index-glycemique/pain-perdu
+crepe-froment,Crêpe sucrée au froment,Petits-déjeuners & Encas,66,moyen,38.0,1.4,100,25.1,https://olvernlab.com/blogs/index-glycemique/crepe-froment
+galette-sarrasin,Galette de sarrasin bretonne (nature),Plats & Accompagnements,40,bas,28.0,3.2,110,12.3,https://olvernlab.com/blogs/index-glycemique/galette-sarrasin
+gaufre-sucree,Gaufre sucrée,Petits-déjeuners & Encas,76,eleve,45.0,1.8,90,30.8,https://olvernlab.com/blogs/index-glycemique/gaufre-sucree
+nutella-pate-tartiner,Pâte à tartiner chocolat-noisette classique,Petits-déjeuners & Encas,55,bas,57.5,3.4,20,6.3,https://olvernlab.com/blogs/index-glycemique/nutella-pate-tartiner
+sirop-d-erable,Sirop d'érable pur,Petits-déjeuners & Encas,54,bas,67.0,0.0,15,5.4,https://olvernlab.com/blogs/index-glycemique/sirop-d-erable
+sirop-d-agave,Sirop d'agave,Petits-déjeuners & Encas,25,bas,75.0,0.0,15,2.8,https://olvernlab.com/blogs/index-glycemique/sirop-d-agave
+sucre-blanc,Sucre blanc de table (saccharose),Petits-déjeuners & Encas,65,moyen,100.0,0.0,10,6.5,https://olvernlab.com/blogs/index-glycemique/sucre-blanc
+sucre-de-coco,Sucre de fleur de coco,Petits-déjeuners & Encas,54,bas,92.0,1.0,10,5.0,https://olvernlab.com/blogs/index-glycemique/sucre-de-coco
+biscuits-petit-beurre,Biscuits secs type Petit-Beurre,Petits-déjeuners & Encas,68,moyen,74.0,2.5,35,17.6,https://olvernlab.com/blogs/index-glycemique/biscuits-petit-beurre
+madeleine,Madeleine classique,Petits-déjeuners & Encas,67,moyen,56.0,1.8,45,16.9,https://olvernlab.com/blogs/index-glycemique/madeleine
+quatre-quarts,Gâteau quatre-quarts,Petits-déjeuners & Encas,65,moyen,53.0,1.4,50,17.2,https://olvernlab.com/blogs/index-glycemique/quatre-quarts
+barre-cerealier-commerce,Barre céréalière chocolatée,Petits-déjeuners & Encas,70,eleve,66.0,4.0,25,11.6,https://olvernlab.com/blogs/index-glycemique/barre-cerealier-commerce
+noix-de-grenoble,Noix de Grenoble,Petits-déjeuners & Encas,15,bas,7.0,6.7,30,0.3,https://olvernlab.com/blogs/index-glycemique/noix-de-grenoble
+noisettes,Noisettes décortiquées,Petits-déjeuners & Encas,15,bas,6.5,9.7,30,0.3,https://olvernlab.com/blogs/index-glycemique/noisettes
+noix-de-cajou,Noix de cajou nature,Petits-déjeuners & Encas,25,bas,22.0,3.3,30,1.6,https://olvernlab.com/blogs/index-glycemique/noix-de-cajou
+pistaches,Pistaches grillées sans sel,Petits-déjeuners & Encas,15,bas,16.0,10.3,30,0.7,https://olvernlab.com/blogs/index-glycemique/pistaches
+graines-de-chia,Graines de chia,Petits-déjeuners & Encas,15,bas,8.0,34.4,20,0.2,https://olvernlab.com/blogs/index-glycemique/graines-de-chia
+beurre-de-cacahuete,Beurre de cacahuète 100 % (sans sucre),Petits-déjeuners & Encas,18,bas,12.0,8.5,20,0.4,https://olvernlab.com/blogs/index-glycemique/beurre-de-cacahuete
+glace-vanille,Crème glacée à la vanille,Petits-déjeuners & Encas,61,moyen,24.0,0.5,80,11.7,https://olvernlab.com/blogs/index-glycemique/glace-vanille
+sorbet-fruits,Sorbet plein fruit sucré,Petits-déjeuners & Encas,65,moyen,28.0,1.2,80,14.6,https://olvernlab.com/blogs/index-glycemique/sorbet-fruits
+pop-corn-nature,Pop-corn nature soufflé à l'air,Petits-déjeuners & Encas,65,moyen,63.0,14.0,25,10.2,https://olvernlab.com/blogs/index-glycemique/pop-corn-nature
+millet,Millet cuit,Féculents & Céréales,71,eleve,23.0,1.3,150,24.5,https://olvernlab.com/blogs/index-glycemique/millet
+amarante,Graines d'amarante soufflées ou cuites,Féculents & Céréales,68,moyen,60.0,6.7,40,16.3,https://olvernlab.com/blogs/index-glycemique/amarante
+epeautre-cuit,Grand épeautre en grains cuit,Féculents & Céréales,45,bas,24.0,3.9,150,16.2,https://olvernlab.com/blogs/index-glycemique/epeautre-cuit
+petit-epeautre,Petit épeautre de Haute-Provence cuit,Féculents & Céréales,40,bas,23.0,4.2,150,13.8,https://olvernlab.com/blogs/index-glycemique/petit-epeautre
+avoine-instantane,Porridge flocon d'avoine instantané (très cuit),Petits-déjeuners & Encas,79,eleve,60.0,8.5,45,21.3,https://olvernlab.com/blogs/index-glycemique/avoine-instantane
+tapioca,Perles de tapioca cuites,Féculents & Céréales,81,eleve,22.0,0.2,150,26.7,https://olvernlab.com/blogs/index-glycemique/tapioca
+vermicelles-de-riz,Nouilles / vermicelles de riz blancs,Féculents & Céréales,61,moyen,25.0,1.0,150,22.9,https://olvernlab.com/blogs/index-glycemique/vermicelles-de-riz
+nouilles-soba,Nouilles soba au sarrasin,Féculents & Céréales,46,bas,21.0,2.5,150,14.5,https://olvernlab.com/blogs/index-glycemique/nouilles-soba
+pizza-pate-blanche,Pizza sur pâte blanche (Margherita),Plats & Accompagnements,70,eleve,31.0,2.0,250,54.2,https://olvernlab.com/blogs/index-glycemique/pizza-pate-blanche
+burger-pain-brioche,Burger pain blanc/brioché,Plats & Accompagnements,66,moyen,26.0,1.8,220,37.8,https://olvernlab.com/blogs/index-glycemique/burger-pain-brioche
+tacos-galette-ble,Wrap / Tortilla de blé blanc,Plats & Accompagnements,55,bas,47.0,3.2,60,15.5,https://olvernlab.com/blogs/index-glycemique/tacos-galette-ble
+sushi-maki,Sushis / Makis (riz vinaigré sucré),Plats & Accompagnements,60,moyen,29.0,0.8,180,31.3,https://olvernlab.com/blogs/index-glycemique/sushi-maki
+risotto-riz-arborio,Risotto crémeux au riz Arborio,Plats & Accompagnements,69,moyen,22.0,0.8,220,33.4,https://olvernlab.com/blogs/index-glycemique/risotto-riz-arborio
+paella,Paella au riz rond,Plats & Accompagnements,62,moyen,20.0,1.2,250,31.0,https://olvernlab.com/blogs/index-glycemique/paella
+taboule-libanais,Taboulé traditionnel au persil et boulgour,Plats & Accompagnements,42,bas,14.0,3.5,150,8.8,https://olvernlab.com/blogs/index-glycemique/taboule-libanais
+salade-cesar,Salade César (sans gros croûtons),Plats & Accompagnements,25,bas,4.5,2.2,250,2.8,https://olvernlab.com/blogs/index-glycemique/salade-cesar
+ratatouille,Ratatouille maison,Plats & Accompagnements,15,bas,4.2,2.4,200,1.3,https://olvernlab.com/blogs/index-glycemique/ratatouille
+soupe-potiron-pomme-terre,Velouté potiron & pomme de terre,Plats & Accompagnements,72,eleve,7.5,1.6,250,13.5,https://olvernlab.com/blogs/index-glycemique/soupe-potiron-pomme-terre
+soupe-lentilles,Soupe épaisse aux lentilles et légumes,Plats & Accompagnements,30,bas,10.5,4.8,250,7.9,https://olvernlab.com/blogs/index-glycemique/soupe-lentilles
+lasagnes-bolognaise,Lasagnes bolognaise maison,Plats & Accompagnements,52,bas,14.0,1.6,280,20.4,https://olvernlab.com/blogs/index-glycemique/lasagnes-bolognaise
+quiche-lorraine,Quiche lorraine,Plats & Accompagnements,48,bas,17.5,1.1,180,15.1,https://olvernlab.com/blogs/index-glycemique/quiche-lorraine
+omelette-champignons,Omelette nature ou aux champignons,Plats & Accompagnements,0,bas,1.2,0.6,160,0.0,https://olvernlab.com/blogs/index-glycemique/omelette-champignons
+saumon-legumes,Pavé de saumon & poêlée de légumes,Plats & Accompagnements,15,bas,2.5,2.0,260,1.0,https://olvernlab.com/blogs/index-glycemique/saumon-legumes
+steak-haricots-verts,Bavette ou poulet grillé + haricots verts,Plats & Accompagnements,15,bas,3.0,2.8,250,1.1,https://olvernlab.com/blogs/index-glycemique/steak-haricots-verts
+choucroute-garnie,Choucroute au chou fermenté (sans pomme de terre),Plats & Accompagnements,20,bas,3.5,2.6,250,1.8,https://olvernlab.com/blogs/index-glycemique/choucroute-garnie
+cassoulet-haricots-blancs,Cassoulet aux haricots blancs,Plats & Accompagnements,35,bas,11.5,5.2,300,12.1,https://olvernlab.com/blogs/index-glycemique/cassoulet-haricots-blancs
+chili-sin-carne,Chili haricots rouges & maïs,Plats & Accompagnements,32,bas,12.5,5.6,280,11.2,https://olvernlab.com/blogs/index-glycemique/chili-sin-carne
+dahl-lentilles-corail,Dahl de lentilles corail au lait de coco,Plats & Accompagnements,28,bas,13.0,4.5,260,9.5,https://olvernlab.com/blogs/index-glycemique/dahl-lentilles-corail
+falafels-pois-chiches,Falafels de pois chiches,Plats & Accompagnements,38,bas,21.0,6.2,120,9.6,https://olvernlab.com/blogs/index-glycemique/falafels-pois-chiches
+pain-hamburger,Pain à burger moelleux industriel,Pains & Viennoiseries,78,eleve,49.0,2.4,60,22.9,https://olvernlab.com/blogs/index-glycemique/pain-hamburger
+pain-pita-blanc,Pain pita blanc,Pains & Viennoiseries,68,moyen,52.0,2.2,60,21.2,https://olvernlab.com/blogs/index-glycemique/pain-pita-blanc
+bagel-blanc,Bagel nature farine blanche,Pains & Viennoiseries,72,eleve,50.0,2.3,85,30.6,https://olvernlab.com/blogs/index-glycemique/bagel-blanc
+biscuit-aperitif-bretzel,Bretzels / biscuits apéritifs soufflés,Petits-déjeuners & Encas,80,eleve,74.0,2.8,30,17.8,https://olvernlab.com/blogs/index-glycemique/biscuit-aperitif-bretzel
+ketchup,Sauce ketchup classique,Plats & Accompagnements,55,bas,25.0,0.4,20,2.8,https://olvernlab.com/blogs/index-glycemique/ketchup
+sauce-barbecue,Sauce barbecue sucrée,Plats & Accompagnements,62,moyen,35.0,0.6,20,4.3,https://olvernlab.com/blogs/index-glycemique/sauce-barbecue
+vinaigre-de-cidre,Vinaigre de cidre,Plats & Accompagnements,5,bas,0.9,0.0,15,0.0,https://olvernlab.com/blogs/index-glycemique/vinaigre-de-cidre
+moutarde-dijon,Moutarde de Dijon,Plats & Accompagnements,15,bas,3.0,3.5,10,0.0,https://olvernlab.com/blogs/index-glycemique/moutarde-dijon
+olives-vertes-noires,Olives vertes ou noires,Plats & Accompagnements,15,bas,1.5,3.2,35,0.1,https://olvernlab.com/blogs/index-glycemique/olives-vertes-noires
